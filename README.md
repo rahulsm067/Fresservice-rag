@@ -1,16 +1,15 @@
 # Freshservice API RAG (Free & Local)
 
-This project scrapes the Freshservice API docs (starting at **ticket attributes**) and builds a Retrieval Augmented Generation (RAG) system using only **free** resources. It runs fully **offline/local** once the docs are scraped.
+This project scrapes the Freshservice API docs (starting at **ticket attributes**) and builds a Retrieval Augmented Generation (RAG) system . It runs fully **offline/local** once the docs are scraped.
 
 ## Stack (all free)
 - **Scraper**: `requests` + `beautifulsoup4` (+ robust retries)  
-- **Text cleaning**: `trafilatura` fallback (optional)  
+- **Text cleaning**: `trafilatura`  
 - **Embeddings**: `sentence-transformers` (`all-MiniLM-L6-v2`)  
 - **Vector DB**: `faiss-cpu`  
-- **LLM**: `microsoft/Phi-3.5-mini-instruct` via `transformers` (CPU okay; small & free)  
+- **LLM**: `mistralai/Mistral-7B-Instruct-v0.2` via `transformers`  
 - **UI (optional)**: `streamlit`
 
-> Note: The official docs host sometimes throttles/blockers crawlers. The scraper includes polite headers, rate-limiting, robots check, and retries. You must run it from a network that can reach the docs.
 
 ## Quickstart
 
@@ -31,7 +30,7 @@ python ingest.py --docs docs_raw --index data/index.faiss --store data/store.jso
 python rag_cli.py "Give me the curl command to create a ticket."
 
 # 6) Optional UI
-streamlit run app/streamlit_app.py
+streamlit run app.py
 ```
 
 ## What you get
