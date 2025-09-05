@@ -1,0 +1,8 @@
+{
+  "start": "https://api.freshservice.com/#ticket_attributes",
+  "allow_hosts": [
+    "support.freshservice.com",
+    "api.freshservice.com"
+  ],
+  "fetched": 60
+}

@@ -1,0 +1,1642 @@
+<h2> Move a Ticket <span class="api-mode-tag">Freshservice</span> <span class="api-mode-tag">Freshservice for MSPs</span> </h2>
+<span class="api-mode-tag">Freshservice</span>
+<span class="api-mode-tag">Freshservice for MSPs</span>
+<div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div>
+<p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p>
+<span style="font-size: 18px;"><strong>Tickets API behavior</strong></span>
+<strong>Tickets API behavior</strong>
+<p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p>
+<strong>Freshservice:</strong>
+<p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p>
+<strong>Freshservice for MSPs:</strong>
+<b>workspace_id</b>
+<p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p>
+<a href="#intro">Learn more</a>
+<p> <b>Freshservice </b> - This API allows you to move a ticket between workspaces while also modifying the assigned group and agent. It performs the following actions: </p>
+<b>Freshservice </b>
+<ul class="dotted-list-style"> <li>Transfers a ticket to a different workspace.</li> <li>Allows the assigned group and agent to be modified.</li> </ul>
+<li>Transfers a ticket to a different workspace.</li>
+<li>Allows the assigned group and agent to be modified.</li>
+<p> <b>Freshservice for MSPs </b> - This API allows you to move a ticket between clients. It performs the following actions: </p>
+<b>Freshservice for MSPs </b>
+<ul class="dotted-list-style"> <li>Transfers a ticket to a different client.</li> <li>Allows the assigned contacts to be modified.</li> </ul>
+<li>Transfers a ticket to a different client.</li>
+<li>Allows the assigned contacts to be modified.</li>
+<p class="notice-block"> <b> Note: </b> <br/> This endpoint is applicable to accounts on the Employee Support Mode and Freshservice for MSPs. </p>
+<b> Note: </b>
+<br/>
+<div class="api-url"> <i class="label label-put label-large">put</i> <span class="icon-globe"></span> <span class="api-request-url"> /api/v2/tickets/[id]/move_workspace </span> </div>
+<i class="label label-put label-large">put</i>
+<span class="icon-globe"></span>
+<span class="api-request-url"> /api/v2/tickets/[id]/move_workspace </span>
+<div class="tabs" data-class-name="move-a-ticket"> <button class="tab-btn active" data-tab="itsm">Freshservice</button> <button class="tab-btn" data-tab="msp">Freshservice for MSPs</button> <div class="indicator"></div> </div>
+<button class="tab-btn active" data-tab="itsm">Freshservice</button>
+<button class="tab-btn" data-tab="msp">Freshservice for MSPs</button>
+<div class="indicator"></div>
+<div class="api-code-container"> <div class="api-code-title"> OAuth 2.0 Scope </div> <div class="api-url api-oauth-scope"> freshservice.tickets.edit </div> </div>
+<div class="api-code-title"> OAuth 2.0 Scope </div>
+<div class="api-url api-oauth-scope"> freshservice.tickets.edit </div>
+<div class="api-code-container api-sample api-code-curl" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Sample code | Curl </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 3, "group_id": 3, "responder_id": 4 }'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-title"> Sample code | Curl </div>
+<div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 3, "group_id": 3, "responder_id": 4 }'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 3, "group_id": 3, "responder_id": 4 }'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 3, "group_id": 3, "responder_id": 4 }'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 3, "group_id": 3, "responder_id": 4 }'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 3, "group_id": 3, "responder_id": 4 }'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 3, "group_id": 3, "responder_id": 4 }'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr>
+<td class="gutter gl"><div class="lineno">1</div></td>
+<div class="lineno">1</div>
+<td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 3, "group_id": 3, "responder_id": 4 }'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td>
+<span class="s1">'{ "workspace_id": 3, "group_id": 3, "responder_id": 4 }'</span>
+<span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="api-code-container api-sample api-code-curl" data-mode="msp" style="display: none;"> <div class="api-code-title"> Sample code | Curl </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 4, "requester_id": 3}'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-title"> Sample code | Curl </div>
+<div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 4, "requester_id": 3}'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 4, "requester_id": 3}'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 4, "requester_id": 3}'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 4, "requester_id": 3}'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 4, "requester_id": 3}'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 4, "requester_id": 3}'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td></tr>
+<td class="gutter gl"><div class="lineno">1</div></td>
+<div class="lineno">1</div>
+<td class="code">curl -v -u api_key:X -X PUT -d <span class="s1">'{ "workspace_id": 4, "requester_id": 3}'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span></td>
+<span class="s1">'{ "workspace_id": 4, "requester_id": 3}'</span>
+<span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/move_workspace'</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="api-code-container" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Response </div> <div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-title"> Response </div>
+<div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr>
+<td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td>
+<div class="lineno">1</div>
+<div class="lineno">2</div>
+<div class="lineno">3</div>
+<div class="lineno">4</div>
+<div class="lineno">5</div>
+<div class="lineno">6</div>
+<div class="lineno">7</div>
+<div class="lineno">8</div>
+<div class="lineno">9</div>
+<div class="lineno">10</div>
+<div class="lineno">11</div>
+<div class="lineno">12</div>
+<div class="lineno">13</div>
+<div class="lineno">14</div>
+<div class="lineno">15</div>
+<div class="lineno">16</div>
+<div class="lineno">17</div>
+<div class="lineno">18</div>
+<div class="lineno">19</div>
+<div class="lineno">20</div>
+<div class="lineno">21</div>
+<div class="lineno">22</div>
+<div class="lineno">23</div>
+<div class="lineno">24</div>
+<div class="lineno">25</div>
+<div class="lineno">26</div>
+<div class="lineno">27</div>
+<div class="lineno">28</div>
+<div class="lineno">29</div>
+<div class="lineno">30</div>
+<div class="lineno">31</div>
+<div class="lineno">32</div>
+<div class="lineno">33</div>
+<div class="lineno">34</div>
+<div class="lineno">35</div>
+<div class="lineno">36</div>
+<div class="lineno">37</div>
+<div class="lineno">38</div>
+<div class="lineno">39</div>
+<div class="lineno">40</div>
+<div class="lineno">41</div>
+<div class="lineno">42</div>
+<div class="lineno">43</div>
+<div class="lineno">44</div>
+<div class="lineno">45</div>
+<div class="lineno">46</div>
+<div class="lineno">47</div>
+<div class="lineno">48</div>
+<div class="lineno">49</div>
+<div class="lineno">50</div>
+<div class="lineno">51</div>
+<div class="lineno">52</div>
+<div class="lineno">53</div>
+<td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td>
+<span class="p">{</span>
+<span class="w">
+      </span>
+<span class="s2">"ticket"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{</span>
+<span class="w">
+        </span>
+<span class="s2">"cc_emails"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[</span>
+<span class="w">
+          </span>
+<span class="s2">"ram@freshservice.com"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"diana@freshservice.com"</span>
+<span class="w">
+        </span>
+<span class="p">],</span>
+<span class="w">
+        </span>
+<span class="s2">"fwd_emails"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[],</span>
+<span class="w">
+        </span>
+<span class="s2">"reply_cc_emails"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[</span>
+<span class="w">
+          </span>
+<span class="s2">"ram@freshservice.com"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"diana@freshservice.com"</span>
+<span class="w">
+        </span>
+<span class="p">],</span>
+<span class="w">
+        </span>
+<span class="s2">"spam"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="kc">false</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"email_config_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"fr_escalated"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="kc">true</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"group_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">3</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"responder_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">4</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"priority"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">3</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"requester_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1000000675</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"requested_for_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1000000670</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"source"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">2</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"status"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">2</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"subject"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Support Needed..."</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"description"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"description_text"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Details about the issue..."</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"category"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"sub_category"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"item_category"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"custom_fields"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{</span>
+<span class="w">
+          </span>
+<span class="s2">"custom_text"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"This is a custom text box"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"auto_checkbox"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="w">
+        </span>
+<span class="p">},</span>
+<span class="w">
+        </span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"type"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Incident"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"to_emails"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"department_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"is_escalated"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="kc">false</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"tags"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[</span>
+<span class="w">
+          </span>
+<span class="s2">"hello"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"how"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"are"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"you"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"now"</span>
+<span class="w">
+        </span>
+<span class="p">],</span>
+<span class="w">
+        </span>
+<span class="s2">"due_by"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2017-09-09T04:04:28+05:30"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"fr_due_by"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2017-09-08T20:04:28+05:30"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"created_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2017-09-08T10:34:28Z"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"updated_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2017-09-11T07:27:07Z"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"resolution_notes"</span>
+<span class="p">:</span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"resolution_notes_html"</span>
+<span class="p">:</span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"attachments"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[],</span>
+<span class="w">
+        </span>
+<span class="s2">"workspace_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">3</span>
+<span class="w">
+      </span>
+<span class="p">}</span>
+<span class="w">
+    </span>
+<span class="p">}</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="api-code-container" data-mode="msp" style="display: none;"> <div class="api-code-title"> Response </div> <div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-title"> Response </div>
+<div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td><td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td></tr>
+<td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div></td>
+<div class="lineno">1</div>
+<div class="lineno">2</div>
+<div class="lineno">3</div>
+<div class="lineno">4</div>
+<div class="lineno">5</div>
+<div class="lineno">6</div>
+<div class="lineno">7</div>
+<div class="lineno">8</div>
+<div class="lineno">9</div>
+<div class="lineno">10</div>
+<div class="lineno">11</div>
+<div class="lineno">12</div>
+<div class="lineno">13</div>
+<div class="lineno">14</div>
+<div class="lineno">15</div>
+<div class="lineno">16</div>
+<div class="lineno">17</div>
+<div class="lineno">18</div>
+<div class="lineno">19</div>
+<div class="lineno">20</div>
+<div class="lineno">21</div>
+<div class="lineno">22</div>
+<div class="lineno">23</div>
+<div class="lineno">24</div>
+<div class="lineno">25</div>
+<div class="lineno">26</div>
+<div class="lineno">27</div>
+<div class="lineno">28</div>
+<div class="lineno">29</div>
+<div class="lineno">30</div>
+<div class="lineno">31</div>
+<div class="lineno">32</div>
+<div class="lineno">33</div>
+<div class="lineno">34</div>
+<div class="lineno">35</div>
+<div class="lineno">36</div>
+<div class="lineno">37</div>
+<div class="lineno">38</div>
+<div class="lineno">39</div>
+<div class="lineno">40</div>
+<div class="lineno">41</div>
+<div class="lineno">42</div>
+<div class="lineno">43</div>
+<div class="lineno">44</div>
+<div class="lineno">45</div>
+<div class="lineno">46</div>
+<div class="lineno">47</div>
+<div class="lineno">48</div>
+<div class="lineno">49</div>
+<div class="lineno">50</div>
+<div class="lineno">51</div>
+<div class="lineno">52</div>
+<div class="lineno">53</div>
+<td class="code"><span class="p">{</span><span class="w">
+      </span><span class="s2">"ticket"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"fwd_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"reply_cc_emails"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"ram@freshservice.com"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"diana@freshservice.com"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"spam"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"email_config_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"responder_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"priority"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requester_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000675</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"requested_for_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000000670</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"source"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"subject"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Support Needed..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"description_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Details about the issue..."</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"sub_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"item_category"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+          </span><span class="s2">"custom_text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"This is a custom text box"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"auto_checkbox"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Incident"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"to_emails"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"department_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"is_escalated"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"tags"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+          </span><span class="s2">"hello"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"how"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"are"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"you"</span><span class="p">,</span><span class="w">
+          </span><span class="s2">"now"</span><span class="w">
+        </span><span class="p">],</span><span class="w">
+        </span><span class="s2">"due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-09T04:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"fr_due_by"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T20:04:28+05:30"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-08T10:34:28Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2017-09-11T07:27:07Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"resolution_notes_html"</span><span class="p">:</span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"attachments"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4</span><span class="w">
+      </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span></td>
+<span class="p">{</span>
+<span class="w">
+      </span>
+<span class="s2">"ticket"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{</span>
+<span class="w">
+        </span>
+<span class="s2">"cc_emails"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[</span>
+<span class="w">
+          </span>
+<span class="s2">"ram@freshservice.com"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"diana@freshservice.com"</span>
+<span class="w">
+        </span>
+<span class="p">],</span>
+<span class="w">
+        </span>
+<span class="s2">"fwd_emails"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[],</span>
+<span class="w">
+        </span>
+<span class="s2">"reply_cc_emails"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[</span>
+<span class="w">
+          </span>
+<span class="s2">"ram@freshservice.com"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"diana@freshservice.com"</span>
+<span class="w">
+        </span>
+<span class="p">],</span>
+<span class="w">
+        </span>
+<span class="s2">"spam"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="kc">false</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"email_config_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"fr_escalated"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="kc">true</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"group_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">3</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"responder_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">4</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"priority"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">3</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"requester_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1000000675</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"requested_for_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1000000670</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"source"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">2</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"status"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">2</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"subject"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Support Needed..."</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"description"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"&lt;div&gt;Details about the issue...&lt;/div&gt;"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"description_text"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Details about the issue..."</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"category"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"sub_category"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"item_category"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"custom_fields"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{</span>
+<span class="w">
+          </span>
+<span class="s2">"custom_text"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"This is a custom text box"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"auto_checkbox"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="w">
+        </span>
+<span class="p">},</span>
+<span class="w">
+        </span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"type"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Incident"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"to_emails"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"department_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"is_escalated"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="kc">false</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"tags"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[</span>
+<span class="w">
+          </span>
+<span class="s2">"hello"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"how"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"are"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"you"</span>
+<span class="p">,</span>
+<span class="w">
+          </span>
+<span class="s2">"now"</span>
+<span class="w">
+        </span>
+<span class="p">],</span>
+<span class="w">
+        </span>
+<span class="s2">"due_by"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2017-09-09T04:04:28+05:30"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"fr_due_by"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2017-09-08T20:04:28+05:30"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"created_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2017-09-08T10:34:28Z"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"updated_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2017-09-11T07:27:07Z"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"resolution_notes"</span>
+<span class="p">:</span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"resolution_notes_html"</span>
+<span class="p">:</span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"attachments"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[],</span>
+<span class="w">
+        </span>
+<span class="s2">"workspace_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">4</span>
+<span class="w">
+      </span>
+<span class="p">}</span>
+<span class="w">
+    </span>
+<span class="p">}</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="scroll-spy" data-itsm="true" data-msp="true" id="delete_a_ticket"><div class="api-content-main"> <h2> Delete a Ticket <span class="api-mode-tag">Freshservice</span> <span class="api-mode-tag">Freshservice for MSPs</span> </h2> <div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div> <p> This API helps you delete a ticket. </p> <p class="notice-block"> <b>Note: </b> <br/> 1. Deleted tickets are not permanently lost. You can retrieve them using the Restore Ticket API.<br/> 2. When a parent SR is deleted all the child tickets will also be deleted. </p> <div class="api-url"> <i class="label label-delete label-large">delete</i> <span class="icon-globe"></span> <span class="api-request-url"> /api/v2/tickets/[id] </span> </div> <div class="api-code-container"> <div class="api-code-title"> OAuth 2.0 Scope </div> <div class="api-url api-oauth-scope"> freshservice.tickets.delete </div> </div> <div class="api-code-container api-sample api-code-curl" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Sample code | Curl </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X DELETE <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> <div class="api-code-container" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Response </div> <div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code"><span class="err">HTTP</span><span class="w"> </span><span class="err">Status:</span><span class="w"> </span><span class="mi">204</span><span class="w"> </span><span class="err">No</span><span class="w"> </span><span class="err">Content</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> <div class="api-code-container api-sample api-code-ruby hide"> <div class="api-code-title"> Sample code | Ruby </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight ruby"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div></td><td class="code"><span class="nb">require</span> <span class="s2">"rubygems"</span>
+<span class="nb">require</span> <span class="s2">"rest_client"</span>
+<span class="nb">require</span> <span class="s2">"json"</span>
+
+<span class="n">value</span> <span class="o">=</span> <span class="mi">58</span> <span class="c1">#pass the ticket display_id here.</span>
+<span class="n">site</span> <span class="o">=</span> <span class="no">RestClient</span><span class="o">::</span><span class="no">Resource</span><span class="nf">.new</span><span class="p">(</span><span class="s2">"https://domain.freshservice.com/helpdesk/tickets/</span><span class="si">#{</span><span class="n">value</span><span class="si">}</span><span class="s2">.json"</span><span class="p">,</span><span class="s2">"user@yourcompany.com"</span><span class="p">,</span><span class="s2">"test"</span><span class="p">)</span>
+<span class="n">response</span> <span class="o">=</span> <span class="n">site</span><span class="nf">.delete</span><span class="p">(</span><span class="ss">:accept</span><span class="o">=&gt;</span><span class="s2">"application/json"</span><span class="p">)</span>
+<span class="nb">puts</span> <span class="s2">"response: </span><span class="si">#{</span><span class="n">response</span><span class="nf">.code</span><span class="si">}</span><span class="s2"> </span><span class="se">\n</span><span class="s2"> </span><span class="si">#{</span><span class="n">response</span><span class="nf">.body</span><span class="si">}</span><span class="s2">"</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> </div> </div>
+<div class="api-content-main"> <h2> Delete a Ticket <span class="api-mode-tag">Freshservice</span> <span class="api-mode-tag">Freshservice for MSPs</span> </h2> <div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div> <p> This API helps you delete a ticket. </p> <p class="notice-block"> <b>Note: </b> <br/> 1. Deleted tickets are not permanently lost. You can retrieve them using the Restore Ticket API.<br/> 2. When a parent SR is deleted all the child tickets will also be deleted. </p> <div class="api-url"> <i class="label label-delete label-large">delete</i> <span class="icon-globe"></span> <span class="api-request-url"> /api/v2/tickets/[id] </span> </div> <div class="api-code-container"> <div class="api-code-title"> OAuth 2.0 Scope </div> <div class="api-url api-oauth-scope"> freshservice.tickets.delete </div> </div> <div class="api-code-container api-sample api-code-curl" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Sample code | Curl </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X DELETE <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> <div class="api-code-container" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Response </div> <div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code"><span class="err">HTTP</span><span class="w"> </span><span class="err">Status:</span><span class="w"> </span><span class="mi">204</span><span class="w"> </span><span class="err">No</span><span class="w"> </span><span class="err">Content</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> <div class="api-code-container api-sample api-code-ruby hide"> <div class="api-code-title"> Sample code | Ruby </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight ruby"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div></td><td class="code"><span class="nb">require</span> <span class="s2">"rubygems"</span>
+<span class="nb">require</span> <span class="s2">"rest_client"</span>
+<span class="nb">require</span> <span class="s2">"json"</span>
+
+<span class="n">value</span> <span class="o">=</span> <span class="mi">58</span> <span class="c1">#pass the ticket display_id here.</span>
+<span class="n">site</span> <span class="o">=</span> <span class="no">RestClient</span><span class="o">::</span><span class="no">Resource</span><span class="nf">.new</span><span class="p">(</span><span class="s2">"https://domain.freshservice.com/helpdesk/tickets/</span><span class="si">#{</span><span class="n">value</span><span class="si">}</span><span class="s2">.json"</span><span class="p">,</span><span class="s2">"user@yourcompany.com"</span><span class="p">,</span><span class="s2">"test"</span><span class="p">)</span>
+<span class="n">response</span> <span class="o">=</span> <span class="n">site</span><span class="nf">.delete</span><span class="p">(</span><span class="ss">:accept</span><span class="o">=&gt;</span><span class="s2">"application/json"</span><span class="p">)</span>
+<span class="nb">puts</span> <span class="s2">"response: </span><span class="si">#{</span><span class="n">response</span><span class="nf">.code</span><span class="si">}</span><span class="s2"> </span><span class="se">\n</span><span class="s2"> </span><span class="si">#{</span><span class="n">response</span><span class="nf">.body</span><span class="si">}</span><span class="s2">"</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> </div>

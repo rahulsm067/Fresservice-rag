@@ -1,0 +1,14 @@
+requests
+beautifulsoup4
+trafilatura
+tqdm
+sentence-transformers
+faiss-cpu
+transformers>=4.43.3
+torch>=2.2.0
+accelerate>=0.30.0
+numpy
+pandas
+pydantic>=2.0.0
+streamlit
+regex

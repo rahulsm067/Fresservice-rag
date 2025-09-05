@@ -1,0 +1,584 @@
+<h2> List all Time Entries of a Ticket <span class="api-mode-tag">Freshservice</span> <span class="api-mode-tag">Freshservice for MSPs</span> </h2>
+<span class="api-mode-tag">Freshservice</span>
+<span class="api-mode-tag">Freshservice for MSPs</span>
+<div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div>
+<p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p>
+<span style="font-size: 18px;"><strong>Tickets API behavior</strong></span>
+<strong>Tickets API behavior</strong>
+<p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p>
+<strong>Freshservice:</strong>
+<p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p>
+<strong>Freshservice for MSPs:</strong>
+<b>workspace_id</b>
+<p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p>
+<a href="#intro">Learn more</a>
+<p>This API helps to view all time entries of a particular ticket.</p>
+<div class="api-url"> <i class="label label-get label-large">get</i> <span class="icon-globe"></span> <span class="api-request-url"> /api/v2/tickets/[ticket_id]/time_entries </span> </div>
+<i class="label label-get label-large">get</i>
+<span class="icon-globe"></span>
+<span class="api-request-url"> /api/v2/tickets/[ticket_id]/time_entries </span>
+<div class="api-code-container"> <div class="api-code-title"> OAuth 2.0 Scope </div> <div class="api-url api-oauth-scope"> freshservice.tickets.time_entries.view </div> </div>
+<div class="api-code-title"> OAuth 2.0 Scope </div>
+<div class="api-url api-oauth-scope"> freshservice.tickets.time_entries.view </div>
+<div class="api-code-container api-sample api-code-curl" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Sample code | Curl </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/time_entries'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-title"> Sample code | Curl </div>
+<div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/time_entries'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/time_entries'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/time_entries'</span></td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/time_entries'</span></td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/time_entries'</span></td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/time_entries'</span></td></tr>
+<td class="gutter gl"><div class="lineno">1</div></td>
+<div class="lineno">1</div>
+<td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/time_entries'</span></td>
+<span class="s2">"Content-Type: application/json"</span>
+<span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/time_entries'</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="api-code-container" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Response </div> <div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"time_entries"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+     </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:17:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 1"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">},</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">21</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:18:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 2"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-title"> Response </div>
+<div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"time_entries"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+     </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:17:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 1"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">},</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">21</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:18:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 2"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"time_entries"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+     </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:17:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 1"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">},</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">21</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:18:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 2"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"time_entries"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+     </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:17:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 1"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">},</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">21</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:18:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 2"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"time_entries"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+     </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:17:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 1"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">},</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">21</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:18:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 2"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"time_entries"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+     </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:17:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 1"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">},</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">21</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:18:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 2"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"time_entries"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+     </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:17:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 1"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">},</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">21</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:18:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 2"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr>
+<td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div></td>
+<div class="lineno">1</div>
+<div class="lineno">2</div>
+<div class="lineno">3</div>
+<div class="lineno">4</div>
+<div class="lineno">5</div>
+<div class="lineno">6</div>
+<div class="lineno">7</div>
+<div class="lineno">8</div>
+<div class="lineno">9</div>
+<div class="lineno">10</div>
+<div class="lineno">11</div>
+<div class="lineno">12</div>
+<div class="lineno">13</div>
+<div class="lineno">14</div>
+<div class="lineno">15</div>
+<div class="lineno">16</div>
+<div class="lineno">17</div>
+<div class="lineno">18</div>
+<div class="lineno">19</div>
+<div class="lineno">20</div>
+<div class="lineno">21</div>
+<div class="lineno">22</div>
+<div class="lineno">23</div>
+<div class="lineno">24</div>
+<div class="lineno">25</div>
+<div class="lineno">26</div>
+<div class="lineno">27</div>
+<div class="lineno">28</div>
+<div class="lineno">29</div>
+<div class="lineno">30</div>
+<div class="lineno">31</div>
+<div class="lineno">32</div>
+<div class="lineno">33</div>
+<div class="lineno">34</div>
+<td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"time_entries"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+     </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:17:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:18:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 1"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">},</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+       </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">21</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T10:18:23Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:40Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T13:19:09Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"03:00"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-18T18:30:00Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"time entry 2"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td>
+<span class="p">{</span>
+<span class="w">
+    </span>
+<span class="s2">"time_entries"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[</span>
+<span class="w">
+     </span>
+<span class="p">{</span>
+<span class="w">
+       </span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">20</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"created_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2019-07-19T10:17:23Z"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"updated_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2019-07-19T13:18:40Z"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"start_time"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2019-07-19T13:18:09Z"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"timer_running"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="kc">false</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"billable"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="kc">true</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"time_spent"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"03:00"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"executed_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2019-07-18T18:30:00Z"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"task_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"workspace_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">3</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"note"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"time entry 1"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"agent_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"custom_fields"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{}</span>
+<span class="w">
+    </span>
+<span class="p">},</span>
+<span class="w">
+    </span>
+<span class="p">{</span>
+<span class="w">
+       </span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">21</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"created_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2019-07-19T10:18:23Z"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"updated_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2019-07-19T13:19:40Z"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"start_time"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2019-07-19T13:19:09Z"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"timer_running"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="kc">false</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"billable"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="kc">true</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"time_spent"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"03:00"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"executed_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2019-07-18T18:30:00Z"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"task_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"workspace_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">3</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"note"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"time entry 2"</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"agent_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1</span>
+<span class="p">,</span>
+<span class="w">
+        </span>
+<span class="s2">"custom_fields"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{}</span>
+<span class="w">
+    </span>
+<span class="p">}</span>
+<span class="w">
+  </span>
+<span class="p">]</span>
+<span class="w">
+</span>
+<span class="p">}</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="scroll-spy" data-itsm="true" data-msp="true" id="update_ticket_time_entry"><div class="api-content-main"> <h2> Update a Time Entry <span class="api-mode-tag">Freshservice</span> <span class="api-mode-tag">Freshservice for MSPs</span> </h2> <div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div> <p> This API can be used to update/modify existing time entry. </p> <p class="notice-block"> <b> Note: </b> <br/> 1. For a running timer, time_spent cannot be updated without stopping it. </p> <table class="table table-bordered api-attributes-table"> <thead> <tr> <th>Attribute</th> <th>Type</th> <th>Description</th> </tr> </thead> <tbody> <tr> <td>id</td> <td>Number</td> <td>Id of the time entry <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>workspace_id</td> <td>Number</td> <td> Workspace ID of the time entry(inherited from the ticket). This attribute is applicable only to accounts on the Employee Support Mode. <i class="label label-info label-small">READ-ONLY</i> </td> </tr> <tr> <td>created_at</td> <td>DateTime</td> <td>Time at which this time-entry is created <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>updated_at</td> <td>DateTime</td> <td>Time at which this time-entry is updated <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>start_time</td> <td>DateTime</td> <td> The time at which the time-entry is added. If a timer, which is in stopped state, is started again, date_time at which the timer is started again <i class="label label-info label-small">READ-ONLY</i> </td> </tr> <tr> <td>timer_running</td> <td>Boolean</td> <td>Cannot update timer_running to the same existing value.</td> </tr> <tr> <td>billable</td> <td>Boolean</td> <td>Can be set to true or false</td> </tr> <tr> <td>time_spent</td> <td>String</td> <td>The total amount of time spent by the timer in hh::mm format.</td> </tr> <tr> <td>executed_at</td> <td>DateTime</td> <td>Time at which the timer is executed. Default value (unless given in request) is the time at which timer is added. Should be less than or equal to current date_time.</td> </tr> <tr> <td>task_id</td> <td>Number</td> <td>Id of the task assigned to the time-entry. Task should be valid on the given ticket and should be assigned to the agent_id</td> </tr> <tr> <td>note</td> <td>String</td> <td>Description of the time-entry</td> </tr> <tr> <td>agent_id</td> <td>Number</td> <td>The user/agent to whom this time-entry is to be assigned MANDATORY</td> </tr> <tr> <td>end_time</td> <td>string</td> <td>Time when the time entry ends. Supported for Freshservice MSPs only.</td> </tr> <tr> <td>work_type</td> <td>string</td> <td>Category of work for the time entry. Supported for Freshservice MSPs only.</td> </tr> </tbody> </table> <div class="api-url"> <i class="label label-put label-large">put</i> <span class="icon-globe"></span> <span class="api-request-url"> /api/v2/tickets/[ticket_id]/time_entries/[id] </span> </div> <div class="api-code-container"> <div class="api-code-title"> OAuth 2.0 Scope </div> <div class="api-url api-oauth-scope"> freshservice.tickets.time_entries.edit </div> </div> <div class="api-code-container api-sample api-code-curl" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Sample code | Curl </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X PUT -d <span class="s1">'{"time_entry":{"note":"text_update","agent_id":1}}'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/time_entries/20'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> <div class="api-code-container" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Response </div> <div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"time_entry"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T14:33:48Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T14:33:48Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T14:33:48Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"00:01"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T14:33:48Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"text_update"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> </div> </div>
+<div class="api-content-main"> <h2> Update a Time Entry <span class="api-mode-tag">Freshservice</span> <span class="api-mode-tag">Freshservice for MSPs</span> </h2> <div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div> <p> This API can be used to update/modify existing time entry. </p> <p class="notice-block"> <b> Note: </b> <br/> 1. For a running timer, time_spent cannot be updated without stopping it. </p> <table class="table table-bordered api-attributes-table"> <thead> <tr> <th>Attribute</th> <th>Type</th> <th>Description</th> </tr> </thead> <tbody> <tr> <td>id</td> <td>Number</td> <td>Id of the time entry <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>workspace_id</td> <td>Number</td> <td> Workspace ID of the time entry(inherited from the ticket). This attribute is applicable only to accounts on the Employee Support Mode. <i class="label label-info label-small">READ-ONLY</i> </td> </tr> <tr> <td>created_at</td> <td>DateTime</td> <td>Time at which this time-entry is created <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>updated_at</td> <td>DateTime</td> <td>Time at which this time-entry is updated <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>start_time</td> <td>DateTime</td> <td> The time at which the time-entry is added. If a timer, which is in stopped state, is started again, date_time at which the timer is started again <i class="label label-info label-small">READ-ONLY</i> </td> </tr> <tr> <td>timer_running</td> <td>Boolean</td> <td>Cannot update timer_running to the same existing value.</td> </tr> <tr> <td>billable</td> <td>Boolean</td> <td>Can be set to true or false</td> </tr> <tr> <td>time_spent</td> <td>String</td> <td>The total amount of time spent by the timer in hh::mm format.</td> </tr> <tr> <td>executed_at</td> <td>DateTime</td> <td>Time at which the timer is executed. Default value (unless given in request) is the time at which timer is added. Should be less than or equal to current date_time.</td> </tr> <tr> <td>task_id</td> <td>Number</td> <td>Id of the task assigned to the time-entry. Task should be valid on the given ticket and should be assigned to the agent_id</td> </tr> <tr> <td>note</td> <td>String</td> <td>Description of the time-entry</td> </tr> <tr> <td>agent_id</td> <td>Number</td> <td>The user/agent to whom this time-entry is to be assigned MANDATORY</td> </tr> <tr> <td>end_time</td> <td>string</td> <td>Time when the time entry ends. Supported for Freshservice MSPs only.</td> </tr> <tr> <td>work_type</td> <td>string</td> <td>Category of work for the time entry. Supported for Freshservice MSPs only.</td> </tr> </tbody> </table> <div class="api-url"> <i class="label label-put label-large">put</i> <span class="icon-globe"></span> <span class="api-request-url"> /api/v2/tickets/[ticket_id]/time_entries/[id] </span> </div> <div class="api-code-container"> <div class="api-code-title"> OAuth 2.0 Scope </div> <div class="api-url api-oauth-scope"> freshservice.tickets.time_entries.edit </div> </div> <div class="api-code-container api-sample api-code-curl" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Sample code | Curl </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X PUT -d <span class="s1">'{"time_entry":{"note":"text_update","agent_id":1}}'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/time_entries/20'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> <div class="api-code-container" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Response </div> <div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"time_entry"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T14:33:48Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T14:33:48Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"start_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T14:33:48Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"timer_running"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"billable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"time_spent"</span><span class="p">:</span><span class="w"> </span><span class="s2">"00:01"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"executed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2019-07-19T14:33:48Z"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"task_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"note"</span><span class="p">:</span><span class="w"> </span><span class="s2">"text_update"</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+        </span><span class="s2">"custom_fields"</span><span class="p">:</span><span class="w"> </span><span class="p">{}</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> </div>

@@ -1,0 +1,346 @@
+<h2> View all Tasks <span class="api-mode-tag">Freshservice</span> <span class="api-mode-tag">Freshservice for MSPs</span> </h2>
+<span class="api-mode-tag">Freshservice</span>
+<span class="api-mode-tag">Freshservice for MSPs</span>
+<div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div>
+<p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p>
+<span style="font-size: 18px;"><strong>Tickets API behavior</strong></span>
+<strong>Tickets API behavior</strong>
+<p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p>
+<strong>Freshservice:</strong>
+<p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p>
+<strong>Freshservice for MSPs:</strong>
+<b>workspace_id</b>
+<p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p>
+<a href="#intro">Learn more</a>
+<p>Retrieve the tasks on a Ticket with the given ID from Freshservice.</p>
+<div class="api-url"> <i class="label label-get label-large">get</i> <span class="icon-globe"></span> <span class="api-request-url"> /api/v2/tickets/[id]/tasks </span> </div>
+<i class="label label-get label-large">get</i>
+<span class="icon-globe"></span>
+<span class="api-request-url"> /api/v2/tickets/[id]/tasks </span>
+<div class="api-code-container"> <div class="api-code-title"> OAuth 2.0 Scope </div> <div class="api-url api-oauth-scope"> freshservice.tickets.tasks.view </div> </div>
+<div class="api-code-title"> OAuth 2.0 Scope </div>
+<div class="api-url api-oauth-scope"> freshservice.tickets.tasks.view </div>
+<div class="api-code-container api-sample api-code-curl" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Sample code | Curl </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/tasks'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-title"> Sample code | Curl </div>
+<div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/tasks'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/tasks'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/tasks'</span></td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/tasks'</span></td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/tasks'</span></td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/tasks'</span></td></tr>
+<td class="gutter gl"><div class="lineno">1</div></td>
+<div class="lineno">1</div>
+<td class="code">curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/tasks'</span></td>
+<span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/tasks'</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="api-code-container" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Response </div> <div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div></td><td class="code"><span class="p">{</span><span class="w">
+  </span><span class="s2">"tasks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+      </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"due_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"notify_before"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Supply lightsabers to all the Jedis"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"We need to re-supply to win the war!"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"closed_at"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-title"> Response </div>
+<div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div></td><td class="code"><span class="p">{</span><span class="w">
+  </span><span class="s2">"tasks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+      </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"due_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"notify_before"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Supply lightsabers to all the Jedis"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"We need to re-supply to win the war!"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"closed_at"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div></td><td class="code"><span class="p">{</span><span class="w">
+  </span><span class="s2">"tasks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+      </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"due_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"notify_before"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Supply lightsabers to all the Jedis"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"We need to re-supply to win the war!"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"closed_at"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div></td><td class="code"><span class="p">{</span><span class="w">
+  </span><span class="s2">"tasks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+      </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"due_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"notify_before"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Supply lightsabers to all the Jedis"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"We need to re-supply to win the war!"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"closed_at"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div></td><td class="code"><span class="p">{</span><span class="w">
+  </span><span class="s2">"tasks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+      </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"due_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"notify_before"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Supply lightsabers to all the Jedis"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"We need to re-supply to win the war!"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"closed_at"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div></td><td class="code"><span class="p">{</span><span class="w">
+  </span><span class="s2">"tasks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+      </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"due_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"notify_before"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Supply lightsabers to all the Jedis"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"We need to re-supply to win the war!"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"closed_at"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div></td><td class="code"><span class="p">{</span><span class="w">
+  </span><span class="s2">"tasks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+      </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"due_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"notify_before"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Supply lightsabers to all the Jedis"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"We need to re-supply to win the war!"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"closed_at"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td></tr>
+<td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div></td>
+<div class="lineno">1</div>
+<div class="lineno">2</div>
+<div class="lineno">3</div>
+<div class="lineno">4</div>
+<div class="lineno">5</div>
+<div class="lineno">6</div>
+<div class="lineno">7</div>
+<div class="lineno">8</div>
+<div class="lineno">9</div>
+<div class="lineno">10</div>
+<div class="lineno">11</div>
+<div class="lineno">12</div>
+<div class="lineno">13</div>
+<div class="lineno">14</div>
+<div class="lineno">15</div>
+<div class="lineno">16</div>
+<div class="lineno">17</div>
+<div class="lineno">18</div>
+<td class="code"><span class="p">{</span><span class="w">
+  </span><span class="s2">"tasks"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="p">{</span><span class="w">
+      </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"due_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"notify_before"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Supply lightsabers to all the Jedis"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"We need to re-supply to win the war!"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T11:44:04.269Z"</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"closed_at"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+      </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span></td>
+<span class="p">{</span>
+<span class="w">
+  </span>
+<span class="s2">"tasks"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[</span>
+<span class="w">
+    </span>
+<span class="p">{</span>
+<span class="w">
+      </span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1</span>
+<span class="p">,</span>
+<span class="w">
+      </span>
+<span class="s2">"agent_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+      </span>
+<span class="s2">"status"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1</span>
+<span class="p">,</span>
+<span class="w">
+      </span>
+<span class="s2">"due_date"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2020-04-27T11:44:04.269Z"</span>
+<span class="p">,</span>
+<span class="w">
+      </span>
+<span class="s2">"notify_before"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">0</span>
+<span class="p">,</span>
+<span class="w">
+      </span>
+<span class="s2">"title"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Supply lightsabers to all the Jedis"</span>
+<span class="p">,</span>
+<span class="w">
+      </span>
+<span class="s2">"description"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"We need to re-supply to win the war!"</span>
+<span class="p">,</span>
+<span class="w">
+      </span>
+<span class="s2">"created_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2020-04-27T11:44:04.269Z"</span>
+<span class="p">,</span>
+<span class="w">
+      </span>
+<span class="s2">"updated_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2020-04-27T11:44:04.269Z"</span>
+<span class="p">,</span>
+<span class="w">
+      </span>
+<span class="s2">"closed_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+      </span>
+<span class="s2">"group_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="err">null</span>
+<span class="p">,</span>
+<span class="w">
+      </span>
+<span class="s2">"workspace_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">2</span>
+<span class="w">
+    </span>
+<span class="p">}</span>
+<span class="w">
+  </span>
+<span class="p">]</span>
+<span class="w">
+</span>
+<span class="p">}</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="scroll-spy" data-itsm="true" data-msp="true" id="update_a_ticket_task"><div class="api-content-main"> <h2> Update a Task <span class="api-mode-tag">Freshservice</span> <span class="api-mode-tag">Freshservice for MSPs</span> </h2> <div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div> <p> Update an existing task on an existing Ticket in Freshservice </p> <div class="api-url"> <i class="label label-put label-large">put</i> <span class="icon-globe"></span> <span class="api-request-url"> /api/v2/tickets/[id]/tasks/[id] </span> </div> <div class="api-code-container"> <div class="api-code-title"> OAuth 2.0 Scope </div> <div class="api-url api-oauth-scope"> freshservice.tickets.tasks.edit </div> </div> <div class="api-code-container api-sample api-code-curl" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Sample code | Curl </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X PUT -d <span class="s1">'{
+  "status": 3,
+  "notify_before": 0,
+  "title": "Supply lightsabers to all the Jedis",
+  "description": "We need to re-supply to win the war!",
+  "workspace_id": 2
+}'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/tasks/1'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> <div class="api-code-container" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Response </div> <div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div></td><td class="code"><span class="p">{</span><span class="w">
+  </span><span class="s2">"task"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+    </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"due_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T12:24:38.217Z"</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"notify_before"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Supply lightsabers to all the Jedis"</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"We need to re-supply to win the war!"</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T12:24:38.217Z"</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T12:24:38.217Z"</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"closed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T12:24:38.217Z"</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w">
+  </span><span class="p">}</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> </div> </div>
+<div class="api-content-main"> <h2> Update a Task <span class="api-mode-tag">Freshservice</span> <span class="api-mode-tag">Freshservice for MSPs</span> </h2> <div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div> <p> Update an existing task on an existing Ticket in Freshservice </p> <div class="api-url"> <i class="label label-put label-large">put</i> <span class="icon-globe"></span> <span class="api-request-url"> /api/v2/tickets/[id]/tasks/[id] </span> </div> <div class="api-code-container"> <div class="api-code-title"> OAuth 2.0 Scope </div> <div class="api-url api-oauth-scope"> freshservice.tickets.tasks.edit </div> </div> <div class="api-code-container api-sample api-code-curl" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Sample code | Curl </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X PUT -d <span class="s1">'{
+  "status": 3,
+  "notify_before": 0,
+  "title": "Supply lightsabers to all the Jedis",
+  "description": "We need to re-supply to win the war!",
+  "workspace_id": 2
+}'</span> <span class="s1">'https://domain.freshservice.com/api/v2/tickets/1/tasks/1'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> <div class="api-code-container" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Response </div> <div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div></td><td class="code"><span class="p">{</span><span class="w">
+  </span><span class="s2">"task"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+    </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"agent_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"status"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"due_date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T12:24:38.217Z"</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"notify_before"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Supply lightsabers to all the Jedis"</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"We need to re-supply to win the war!"</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T12:24:38.217Z"</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T12:24:38.217Z"</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"closed_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2020-04-27T12:24:38.217Z"</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"group_id"</span><span class="p">:</span><span class="w"> </span><span class="err">null</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"workspace_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w">
+  </span><span class="p">}</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> </div>

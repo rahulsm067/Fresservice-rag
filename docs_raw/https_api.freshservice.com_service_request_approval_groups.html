@@ -1,0 +1,451 @@
+<h2> Cancel an approval <span class="api-mode-tag">Freshservice</span> </h2>
+<span class="api-mode-tag">Freshservice</span>
+<div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div>
+<p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p>
+<span style="font-size: 18px;"><strong>Tickets API behavior</strong></span>
+<strong>Tickets API behavior</strong>
+<p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p>
+<strong>Freshservice:</strong>
+<p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p>
+<strong>Freshservice for MSPs:</strong>
+<b>workspace_id</b>
+<p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p>
+<a href="#intro">Learn more</a>
+<p> Cancel an existing approval on a Service Request </p>
+<p class="notice-block"> <b>Note: </b> You can only update the approval status of a request to "cancelled" state through this API. Any other status change will be done based on the approver's action. </p>
+<b>Note: </b>
+<div class="api-url"> <i class="label label-put label-large">put</i> <span class="icon-globe"></span> <span class="api-request-url"> /api/v2/tickets/[ticket_id]/approvals/[id] </span> </div>
+<i class="label label-put label-large">put</i>
+<span class="icon-globe"></span>
+<span class="api-request-url"> /api/v2/tickets/[ticket_id]/approvals/[id] </span>
+<div class="api-code-container"> <div class="api-code-title"> OAuth 2.0 Scope </div> <div class="api-url api-oauth-scope"> freshservice.tickets.edit </div> </div>
+<div class="api-code-title"> OAuth 2.0 Scope </div>
+<div class="api-url api-oauth-scope"> freshservice.tickets.edit </div>
+<div class="api-code-container api-sample api-code-curl" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Sample code | Curl </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -d <span class="s1">'{ "approval_status":{ "id":3 }}'</span> -X PUT <span class="s1">'https://domain.freshservice.com/api/v2/tickets/20/approvals/1'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-title"> Sample code | Curl </div>
+<div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -d <span class="s1">'{ "approval_status":{ "id":3 }}'</span> -X PUT <span class="s1">'https://domain.freshservice.com/api/v2/tickets/20/approvals/1'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -d <span class="s1">'{ "approval_status":{ "id":3 }}'</span> -X PUT <span class="s1">'https://domain.freshservice.com/api/v2/tickets/20/approvals/1'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -d <span class="s1">'{ "approval_status":{ "id":3 }}'</span> -X PUT <span class="s1">'https://domain.freshservice.com/api/v2/tickets/20/approvals/1'</span></td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -d <span class="s1">'{ "approval_status":{ "id":3 }}'</span> -X PUT <span class="s1">'https://domain.freshservice.com/api/v2/tickets/20/approvals/1'</span></td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -d <span class="s1">'{ "approval_status":{ "id":3 }}'</span> -X PUT <span class="s1">'https://domain.freshservice.com/api/v2/tickets/20/approvals/1'</span></td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -d <span class="s1">'{ "approval_status":{ "id":3 }}'</span> -X PUT <span class="s1">'https://domain.freshservice.com/api/v2/tickets/20/approvals/1'</span></td></tr>
+<td class="gutter gl"><div class="lineno">1</div></td>
+<div class="lineno">1</div>
+<td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -d <span class="s1">'{ "approval_status":{ "id":3 }}'</span> -X PUT <span class="s1">'https://domain.freshservice.com/api/v2/tickets/20/approvals/1'</span></td>
+<span class="s2">"Content-Type: application/json"</span>
+<span class="s1">'{ "approval_status":{ "id":3 }}'</span>
+<span class="s1">'https://domain.freshservice.com/api/v2/tickets/20/approvals/1'</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="api-code-container" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Response </div> <div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div></td><td class="code"><span class="p">{</span><span class="w">
+	</span><span class="s2">"approval"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+		</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2022-12-08T11:52:41Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2023-01-09T08:48:23Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Alexander Schroeder"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_type"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ronald Weasley"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_status"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"cancelled"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"delegatee"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">29</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rolanda Hooch"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"approval_group"</span><span class="p">:</span><span class="w"> 
+			</span><span class="p">{</span><span class="w">
+ 			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3655</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"test set 1"</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"rule"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"latest_remark"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="w">
+	</span><span class="p">}</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-title"> Response </div>
+<div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div></td><td class="code"><span class="p">{</span><span class="w">
+	</span><span class="s2">"approval"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+		</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2022-12-08T11:52:41Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2023-01-09T08:48:23Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Alexander Schroeder"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_type"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ronald Weasley"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_status"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"cancelled"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"delegatee"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">29</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rolanda Hooch"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"approval_group"</span><span class="p">:</span><span class="w"> 
+			</span><span class="p">{</span><span class="w">
+ 			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3655</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"test set 1"</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"rule"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"latest_remark"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="w">
+	</span><span class="p">}</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div></td><td class="code"><span class="p">{</span><span class="w">
+	</span><span class="s2">"approval"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+		</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2022-12-08T11:52:41Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2023-01-09T08:48:23Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Alexander Schroeder"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_type"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ronald Weasley"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_status"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"cancelled"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"delegatee"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">29</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rolanda Hooch"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"approval_group"</span><span class="p">:</span><span class="w"> 
+			</span><span class="p">{</span><span class="w">
+ 			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3655</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"test set 1"</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"rule"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"latest_remark"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="w">
+	</span><span class="p">}</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div></td><td class="code"><span class="p">{</span><span class="w">
+	</span><span class="s2">"approval"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+		</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2022-12-08T11:52:41Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2023-01-09T08:48:23Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Alexander Schroeder"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_type"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ronald Weasley"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_status"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"cancelled"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"delegatee"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">29</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rolanda Hooch"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"approval_group"</span><span class="p">:</span><span class="w"> 
+			</span><span class="p">{</span><span class="w">
+ 			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3655</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"test set 1"</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"rule"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"latest_remark"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="w">
+	</span><span class="p">}</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div></td><td class="code"><span class="p">{</span><span class="w">
+	</span><span class="s2">"approval"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+		</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2022-12-08T11:52:41Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2023-01-09T08:48:23Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Alexander Schroeder"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_type"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ronald Weasley"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_status"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"cancelled"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"delegatee"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">29</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rolanda Hooch"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"approval_group"</span><span class="p">:</span><span class="w"> 
+			</span><span class="p">{</span><span class="w">
+ 			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3655</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"test set 1"</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"rule"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"latest_remark"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="w">
+	</span><span class="p">}</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div></td><td class="code"><span class="p">{</span><span class="w">
+	</span><span class="s2">"approval"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+		</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2022-12-08T11:52:41Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2023-01-09T08:48:23Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Alexander Schroeder"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_type"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ronald Weasley"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_status"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"cancelled"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"delegatee"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">29</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rolanda Hooch"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"approval_group"</span><span class="p">:</span><span class="w"> 
+			</span><span class="p">{</span><span class="w">
+ 			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3655</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"test set 1"</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"rule"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"latest_remark"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="w">
+	</span><span class="p">}</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div></td><td class="code"><span class="p">{</span><span class="w">
+	</span><span class="s2">"approval"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+		</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2022-12-08T11:52:41Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2023-01-09T08:48:23Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Alexander Schroeder"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_type"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ronald Weasley"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_status"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"cancelled"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"delegatee"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">29</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rolanda Hooch"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"approval_group"</span><span class="p">:</span><span class="w"> 
+			</span><span class="p">{</span><span class="w">
+ 			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3655</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"test set 1"</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"rule"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"latest_remark"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="w">
+	</span><span class="p">}</span><span class="w">
+</span><span class="p">}</span></td></tr>
+<td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div></td>
+<div class="lineno">1</div>
+<div class="lineno">2</div>
+<div class="lineno">3</div>
+<div class="lineno">4</div>
+<div class="lineno">5</div>
+<div class="lineno">6</div>
+<div class="lineno">7</div>
+<div class="lineno">8</div>
+<div class="lineno">9</div>
+<div class="lineno">10</div>
+<div class="lineno">11</div>
+<div class="lineno">12</div>
+<div class="lineno">13</div>
+<div class="lineno">14</div>
+<div class="lineno">15</div>
+<div class="lineno">16</div>
+<div class="lineno">17</div>
+<div class="lineno">18</div>
+<div class="lineno">19</div>
+<div class="lineno">20</div>
+<div class="lineno">21</div>
+<div class="lineno">22</div>
+<div class="lineno">23</div>
+<div class="lineno">24</div>
+<div class="lineno">25</div>
+<div class="lineno">26</div>
+<div class="lineno">27</div>
+<div class="lineno">28</div>
+<td class="code"><span class="p">{</span><span class="w">
+	</span><span class="s2">"approval"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+		</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2022-12-08T11:52:41Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"updated_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2023-01-09T08:48:23Z"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approver_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Alexander Schroeder"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_type"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"level"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"user_name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ronald Weasley"</span><span class="p">,</span><span class="w">
+		</span><span class="s2">"approval_status"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"cancelled"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"delegatee"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">29</span><span class="p">,</span><span class="w">
+			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rolanda Hooch"</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"approval_group"</span><span class="p">:</span><span class="w"> 
+			</span><span class="p">{</span><span class="w">
+ 			</span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">3655</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"test set 1"</span><span class="p">,</span><span class="w">
+  			</span><span class="s2">"rule"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="w">
+		</span><span class="p">},</span><span class="w">
+		</span><span class="s2">"latest_remark"</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span><span class="w">
+	</span><span class="p">}</span><span class="w">
+</span><span class="p">}</span></td>
+<span class="p">{</span>
+<span class="w">
+	</span>
+<span class="s2">"approval"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{</span>
+<span class="w">
+		</span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1</span>
+<span class="p">,</span>
+<span class="w">
+		</span>
+<span class="s2">"created_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2022-12-08T11:52:41Z"</span>
+<span class="p">,</span>
+<span class="w">
+		</span>
+<span class="s2">"updated_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2023-01-09T08:48:23Z"</span>
+<span class="p">,</span>
+<span class="w">
+		</span>
+<span class="s2">"approver_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">8</span>
+<span class="p">,</span>
+<span class="w">
+		</span>
+<span class="s2">"approver_name"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Alexander Schroeder"</span>
+<span class="p">,</span>
+<span class="w">
+		</span>
+<span class="s2">"approval_type"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1</span>
+<span class="p">,</span>
+<span class="w">
+		</span>
+<span class="s2">"user_id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1</span>
+<span class="p">,</span>
+<span class="w">
+		</span>
+<span class="s2">"level"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">2</span>
+<span class="p">,</span>
+<span class="w">
+		</span>
+<span class="s2">"user_name"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Ronald Weasley"</span>
+<span class="p">,</span>
+<span class="w">
+		</span>
+<span class="s2">"approval_status"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{</span>
+<span class="w">
+			</span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">3</span>
+<span class="p">,</span>
+<span class="w">
+			</span>
+<span class="s2">"name"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"cancelled"</span>
+<span class="w">
+		</span>
+<span class="p">},</span>
+<span class="w">
+		</span>
+<span class="s2">"delegatee"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{</span>
+<span class="w">
+			</span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">29</span>
+<span class="p">,</span>
+<span class="w">
+			</span>
+<span class="s2">"name"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Rolanda Hooch"</span>
+<span class="w">
+		</span>
+<span class="p">},</span>
+<span class="w">
+		</span>
+<span class="s2">"approval_group"</span>
+<span class="p">:</span>
+<span class="w"> 
+			</span>
+<span class="p">{</span>
+<span class="w">
+ 			</span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">3655</span>
+<span class="p">,</span>
+<span class="w">
+  			</span>
+<span class="s2">"name"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"test set 1"</span>
+<span class="p">,</span>
+<span class="w">
+  			</span>
+<span class="s2">"rule"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1</span>
+<span class="w">
+		</span>
+<span class="p">},</span>
+<span class="w">
+		</span>
+<span class="s2">"latest_remark"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">""</span>
+<span class="w">
+	</span>
+<span class="p">}</span>
+<span class="w">
+</span>
+<span class="p">}</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="scroll-spy" data-itsm="true" id="service_request_approval_groups"><div class="api-content-main"> <h2> Approval Groups <span class="api-mode-tag">Freshservice</span> </h2> <p class="api-info-text">This section lists all API that can be used to create, edit or otherwise manipulate Service Request Approval Groups.</p> <table class="table table-bordered api-attributes-table"> <thead> <tr> <th>Attribute</th> <th>Type</th> <th>Description</th> </tr> </thead> <tbody> <tr> <td>approval_group</td> <td>hash</td> <td>Status ID, Name, and Rule of the approval group</td> </tr> <tr> <td>approval_chain</td> <td>hash</td> <td>Level, Name, Rule, and Status of the approval chain</td> </tr> <tr> <td>id</td> <td>number</td> <td>Unique ID of the approval</td> </tr> <tr> <td>name</td> <td>string</td> <td>Name of the approval group</td> </tr> <tr> <td>rule</td> <td>number</td> <td>Helps define the type of approval in case there are more than one approvers</td> </tr> <tr> <td>status</td> <td>hash</td> <td>Status ID and Name of the approval</td> </tr> <tr> <td>level</td> <td>number</td> <td>Indicates the level information for multi-level approvals</td> </tr> </tbody> </table> <h3 class="api-overview-heading">Approval Properties</h3> <p class="api-info-text">Approvals use certain fixed numerical values to denote its status and types. These numerical values along with their meanings are given below:</p> <div class="fc"> <div class="fg-4"> <table class="table table-bordered ticket-properties-table"> <thead> <tr> <th>Rule</th> <th>Value</th> </tr> </thead> <tbody> <tr> <td>To be approved by Everyone</td> <td>1</td> </tr> <tr> <td>To be approved by Anyone</td> <td>2</td> </tr> <tr> <td>To be approved by Majority</td> <td>3</td> </tr> <tr> <td>To be approved by First Responder</td> <td>4</td> </tr> </tbody> </table> </div> <div class="fg-4"> <table class="table table-bordered ticket-properties-table"> <thead> <tr> <th>Status</th> <th>Value</th> </tr> </thead> <tbody> <tr> <td>Requested</td> <td>0</td> </tr> <tr> <td>Approved</td> <td>1</td> </tr> <tr> <td>Rejected</td> <td>2</td> </tr> <tr> <td>Cancelled</td> <td>3</td> </tr> </tbody> </table> </div> </div> </div> </div>
+<div class="api-content-main"> <h2> Approval Groups <span class="api-mode-tag">Freshservice</span> </h2> <p class="api-info-text">This section lists all API that can be used to create, edit or otherwise manipulate Service Request Approval Groups.</p> <table class="table table-bordered api-attributes-table"> <thead> <tr> <th>Attribute</th> <th>Type</th> <th>Description</th> </tr> </thead> <tbody> <tr> <td>approval_group</td> <td>hash</td> <td>Status ID, Name, and Rule of the approval group</td> </tr> <tr> <td>approval_chain</td> <td>hash</td> <td>Level, Name, Rule, and Status of the approval chain</td> </tr> <tr> <td>id</td> <td>number</td> <td>Unique ID of the approval</td> </tr> <tr> <td>name</td> <td>string</td> <td>Name of the approval group</td> </tr> <tr> <td>rule</td> <td>number</td> <td>Helps define the type of approval in case there are more than one approvers</td> </tr> <tr> <td>status</td> <td>hash</td> <td>Status ID and Name of the approval</td> </tr> <tr> <td>level</td> <td>number</td> <td>Indicates the level information for multi-level approvals</td> </tr> </tbody> </table> <h3 class="api-overview-heading">Approval Properties</h3> <p class="api-info-text">Approvals use certain fixed numerical values to denote its status and types. These numerical values along with their meanings are given below:</p> <div class="fc"> <div class="fg-4"> <table class="table table-bordered ticket-properties-table"> <thead> <tr> <th>Rule</th> <th>Value</th> </tr> </thead> <tbody> <tr> <td>To be approved by Everyone</td> <td>1</td> </tr> <tr> <td>To be approved by Anyone</td> <td>2</td> </tr> <tr> <td>To be approved by Majority</td> <td>3</td> </tr> <tr> <td>To be approved by First Responder</td> <td>4</td> </tr> </tbody> </table> </div> <div class="fg-4"> <table class="table table-bordered ticket-properties-table"> <thead> <tr> <th>Status</th> <th>Value</th> </tr> </thead> <tbody> <tr> <td>Requested</td> <td>0</td> </tr> <tr> <td>Approved</td> <td>1</td> </tr> <tr> <td>Rejected</td> <td>2</td> </tr> <tr> <td>Cancelled</td> <td>3</td> </tr> </tbody> </table> </div> </div> </div>

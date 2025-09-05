@@ -1,0 +1,862 @@
+<h2> Get Ticket Activity <span class="api-mode-tag">Freshservice</span> <span class="api-mode-tag">Freshservice for MSPs</span> </h2>
+<span class="api-mode-tag">Freshservice</span>
+<span class="api-mode-tag">Freshservice for MSPs</span>
+<div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div>
+<p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p>
+<span style="font-size: 18px;"><strong>Tickets API behavior</strong></span>
+<strong>Tickets API behavior</strong>
+<p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p>
+<strong>Freshservice:</strong>
+<p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p>
+<strong>Freshservice for MSPs:</strong>
+<b>workspace_id</b>
+<p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p>
+<a href="#intro">Learn more</a>
+<p> Retrieve recent ticket activity for any ticket using ticket ID. The response contains the user ID of agents who performed actions on the ticket and the actions performed. Filter ticket activities using content/sub-content. </p>
+<p class="notice-block"> <b>Note: </b> <br/> By default, the recent 20 activities are returned. To retrieve activities further down the timeline, use next_page_url token and raise a new API request. <br/> </p>
+<b>Note: </b>
+<br/>
+<br/>
+<div class="api-url"> <i class="label label-get label-large">get</i> <span class="icon-globe"></span> <span class="api-request-url"> /api/v2/tickets/[id]/activities </span> </div>
+<i class="label label-get label-large">get</i>
+<span class="icon-globe"></span>
+<span class="api-request-url"> /api/v2/tickets/[id]/activities </span>
+<div class="api-code-container"> <div class="api-code-title"> OAuth 2.0 Scope </div> <div class="api-url api-oauth-scope"> freshservice.tickets.view </div> </div>
+<div class="api-code-title"> OAuth 2.0 Scope </div>
+<div class="api-url api-oauth-scope"> freshservice.tickets.view </div>
+<div class="api-code-container api-sample api-code-curl" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Sample code | Curl </div> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/152/activities'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-title"> Sample code | Curl </div>
+<div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/152/activities'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/152/activities'</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/152/activities'</span></td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/152/activities'</span></td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/152/activities'</span></td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/152/activities'</span></td></tr>
+<td class="gutter gl"><div class="lineno">1</div></td>
+<div class="lineno">1</div>
+<td class="code">curl -v -u api_key:X -H <span class="s2">"Content-Type: application/json"</span> -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/152/activities'</span></td>
+<span class="s2">"Content-Type: application/json"</span>
+<span class="s1">'https://domain.freshservice.com/api/v2/tickets/152/activities'</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="api-code-container" data-mode="itsm" style="display: block;"> <div class="api-code-title"> Response </div> <div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div><div class="lineno">54</div><div class="lineno">55</div><div class="lineno">56</div><div class="lineno">57</div><div class="lineno">58</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"activities"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1434</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" restored this ticket from trash"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-15T05:28:10Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">123456</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" deleted this ticket"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:10:05Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Department as Development and set Group as Capacity Management Team"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed Copy of sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Source as Portal"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4223</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Filius Flitwick"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"created ticket for Email210609233300,  set Status as Open, set Urgency as Low, set Priority as Medium, set Source as Portal, set Type as Incident and set Impact as Low"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"System executed Default SLA Policy (SLA)"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">}</span><span class="w">
+    </span><span class="p">],</span><span class="w">
+    </span><span class="s2">"next_page_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://domain.freshservice.com/api/v2/tickets/152/activities?start_token=1809702706264195955"</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-title"> Response </div>
+<div class="api-code-content expand-response-content"> <div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div><div class="lineno">54</div><div class="lineno">55</div><div class="lineno">56</div><div class="lineno">57</div><div class="lineno">58</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"activities"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1434</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" restored this ticket from trash"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-15T05:28:10Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">123456</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" deleted this ticket"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:10:05Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Department as Development and set Group as Capacity Management Team"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed Copy of sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Source as Portal"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4223</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Filius Flitwick"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"created ticket for Email210609233300,  set Status as Open, set Urgency as Low, set Priority as Medium, set Source as Portal, set Type as Incident and set Impact as Low"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"System executed Default SLA Policy (SLA)"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">}</span><span class="w">
+    </span><span class="p">],</span><span class="w">
+    </span><span class="s2">"next_page_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://domain.freshservice.com/api/v2/tickets/152/activities?start_token=1809702706264195955"</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div><div class="lineno">54</div><div class="lineno">55</div><div class="lineno">56</div><div class="lineno">57</div><div class="lineno">58</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"activities"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1434</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" restored this ticket from trash"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-15T05:28:10Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">123456</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" deleted this ticket"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:10:05Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Department as Development and set Group as Capacity Management Team"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed Copy of sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Source as Portal"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4223</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Filius Flitwick"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"created ticket for Email210609233300,  set Status as Open, set Urgency as Low, set Priority as Medium, set Source as Portal, set Type as Incident and set Impact as Low"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"System executed Default SLA Policy (SLA)"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">}</span><span class="w">
+    </span><span class="p">],</span><span class="w">
+    </span><span class="s2">"next_page_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://domain.freshservice.com/api/v2/tickets/152/activities?start_token=1809702706264195955"</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight json"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div><div class="lineno">54</div><div class="lineno">55</div><div class="lineno">56</div><div class="lineno">57</div><div class="lineno">58</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"activities"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1434</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" restored this ticket from trash"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-15T05:28:10Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">123456</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" deleted this ticket"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:10:05Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Department as Development and set Group as Capacity Management Team"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed Copy of sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Source as Portal"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4223</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Filius Flitwick"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"created ticket for Email210609233300,  set Status as Open, set Urgency as Low, set Priority as Medium, set Source as Portal, set Type as Incident and set Impact as Low"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"System executed Default SLA Policy (SLA)"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">}</span><span class="w">
+    </span><span class="p">],</span><span class="w">
+    </span><span class="s2">"next_page_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://domain.freshservice.com/api/v2/tickets/152/activities?start_token=1809702706264195955"</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div><div class="lineno">54</div><div class="lineno">55</div><div class="lineno">56</div><div class="lineno">57</div><div class="lineno">58</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"activities"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1434</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" restored this ticket from trash"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-15T05:28:10Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">123456</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" deleted this ticket"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:10:05Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Department as Development and set Group as Capacity Management Team"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed Copy of sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Source as Portal"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4223</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Filius Flitwick"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"created ticket for Email210609233300,  set Status as Open, set Urgency as Low, set Priority as Medium, set Source as Portal, set Type as Incident and set Impact as Low"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"System executed Default SLA Policy (SLA)"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">}</span><span class="w">
+    </span><span class="p">],</span><span class="w">
+    </span><span class="s2">"next_page_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://domain.freshservice.com/api/v2/tickets/152/activities?start_token=1809702706264195955"</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div><div class="lineno">54</div><div class="lineno">55</div><div class="lineno">56</div><div class="lineno">57</div><div class="lineno">58</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"activities"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1434</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" restored this ticket from trash"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-15T05:28:10Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">123456</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" deleted this ticket"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:10:05Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Department as Development and set Group as Capacity Management Team"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed Copy of sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Source as Portal"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4223</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Filius Flitwick"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"created ticket for Email210609233300,  set Status as Open, set Urgency as Low, set Priority as Medium, set Source as Portal, set Type as Incident and set Impact as Low"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"System executed Default SLA Policy (SLA)"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">}</span><span class="w">
+    </span><span class="p">],</span><span class="w">
+    </span><span class="s2">"next_page_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://domain.freshservice.com/api/v2/tickets/152/activities?start_token=1809702706264195955"</span><span class="w">
+</span><span class="p">}</span></td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div><div class="lineno">54</div><div class="lineno">55</div><div class="lineno">56</div><div class="lineno">57</div><div class="lineno">58</div></td><td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"activities"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1434</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" restored this ticket from trash"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-15T05:28:10Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">123456</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" deleted this ticket"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:10:05Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Department as Development and set Group as Capacity Management Team"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed Copy of sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Source as Portal"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4223</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Filius Flitwick"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"created ticket for Email210609233300,  set Status as Open, set Urgency as Low, set Priority as Medium, set Source as Portal, set Type as Incident and set Impact as Low"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"System executed Default SLA Policy (SLA)"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">}</span><span class="w">
+    </span><span class="p">],</span><span class="w">
+    </span><span class="s2">"next_page_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://domain.freshservice.com/api/v2/tickets/152/activities?start_token=1809702706264195955"</span><span class="w">
+</span><span class="p">}</span></td></tr>
+<td class="gutter gl"><div class="lineno">1</div><div class="lineno">2</div><div class="lineno">3</div><div class="lineno">4</div><div class="lineno">5</div><div class="lineno">6</div><div class="lineno">7</div><div class="lineno">8</div><div class="lineno">9</div><div class="lineno">10</div><div class="lineno">11</div><div class="lineno">12</div><div class="lineno">13</div><div class="lineno">14</div><div class="lineno">15</div><div class="lineno">16</div><div class="lineno">17</div><div class="lineno">18</div><div class="lineno">19</div><div class="lineno">20</div><div class="lineno">21</div><div class="lineno">22</div><div class="lineno">23</div><div class="lineno">24</div><div class="lineno">25</div><div class="lineno">26</div><div class="lineno">27</div><div class="lineno">28</div><div class="lineno">29</div><div class="lineno">30</div><div class="lineno">31</div><div class="lineno">32</div><div class="lineno">33</div><div class="lineno">34</div><div class="lineno">35</div><div class="lineno">36</div><div class="lineno">37</div><div class="lineno">38</div><div class="lineno">39</div><div class="lineno">40</div><div class="lineno">41</div><div class="lineno">42</div><div class="lineno">43</div><div class="lineno">44</div><div class="lineno">45</div><div class="lineno">46</div><div class="lineno">47</div><div class="lineno">48</div><div class="lineno">49</div><div class="lineno">50</div><div class="lineno">51</div><div class="lineno">52</div><div class="lineno">53</div><div class="lineno">54</div><div class="lineno">55</div><div class="lineno">56</div><div class="lineno">57</div><div class="lineno">58</div></td>
+<div class="lineno">1</div>
+<div class="lineno">2</div>
+<div class="lineno">3</div>
+<div class="lineno">4</div>
+<div class="lineno">5</div>
+<div class="lineno">6</div>
+<div class="lineno">7</div>
+<div class="lineno">8</div>
+<div class="lineno">9</div>
+<div class="lineno">10</div>
+<div class="lineno">11</div>
+<div class="lineno">12</div>
+<div class="lineno">13</div>
+<div class="lineno">14</div>
+<div class="lineno">15</div>
+<div class="lineno">16</div>
+<div class="lineno">17</div>
+<div class="lineno">18</div>
+<div class="lineno">19</div>
+<div class="lineno">20</div>
+<div class="lineno">21</div>
+<div class="lineno">22</div>
+<div class="lineno">23</div>
+<div class="lineno">24</div>
+<div class="lineno">25</div>
+<div class="lineno">26</div>
+<div class="lineno">27</div>
+<div class="lineno">28</div>
+<div class="lineno">29</div>
+<div class="lineno">30</div>
+<div class="lineno">31</div>
+<div class="lineno">32</div>
+<div class="lineno">33</div>
+<div class="lineno">34</div>
+<div class="lineno">35</div>
+<div class="lineno">36</div>
+<div class="lineno">37</div>
+<div class="lineno">38</div>
+<div class="lineno">39</div>
+<div class="lineno">40</div>
+<div class="lineno">41</div>
+<div class="lineno">42</div>
+<div class="lineno">43</div>
+<div class="lineno">44</div>
+<div class="lineno">45</div>
+<div class="lineno">46</div>
+<div class="lineno">47</div>
+<div class="lineno">48</div>
+<div class="lineno">49</div>
+<div class="lineno">50</div>
+<div class="lineno">51</div>
+<div class="lineno">52</div>
+<div class="lineno">53</div>
+<div class="lineno">54</div>
+<div class="lineno">55</div>
+<div class="lineno">56</div>
+<div class="lineno">57</div>
+<div class="lineno">58</div>
+<td class="code"><span class="p">{</span><span class="w">
+    </span><span class="s2">"activities"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">1434</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" restored this ticket from trash"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-15T05:28:10Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">123456</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Rubeus Hagrid"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" deleted this ticket"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:10:05Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Department as Development and set Group as Capacity Management Team"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Ticket Workflow"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">" executed Copy of sla test 1 workflow from Ticket is raised  event"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"set Source as Portal"</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"Workflow Ends"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">},</span><span class="w">
+        </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"actor"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="s2">"id"</span><span class="p">:</span><span class="w"> </span><span class="mi">4223</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Filius Flitwick"</span><span class="w">
+            </span><span class="p">},</span><span class="w">
+            </span><span class="s2">"content"</span><span class="p">:</span><span class="w"> </span><span class="s2">"created ticket for Email210609233300,  set Status as Open, set Urgency as Low, set Priority as Medium, set Source as Portal, set Type as Incident and set Impact as Low"</span><span class="p">,</span><span class="w">
+            </span><span class="s2">"sub_contents"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+                </span><span class="s2">"System executed Default SLA Policy (SLA)"</span><span class="w">
+            </span><span class="p">],</span><span class="w">
+            </span><span class="s2">"created_at"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2021-06-09T18:03:01Z"</span><span class="w">
+        </span><span class="p">}</span><span class="w">
+    </span><span class="p">],</span><span class="w">
+    </span><span class="s2">"next_page_url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://domain.freshservice.com/api/v2/tickets/152/activities?start_token=1809702706264195955"</span><span class="w">
+</span><span class="p">}</span></td>
+<span class="p">{</span>
+<span class="w">
+    </span>
+<span class="s2">"activities"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[</span>
+<span class="w">
+        </span>
+<span class="p">{</span>
+<span class="w">
+            </span>
+<span class="s2">"actor"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{</span>
+<span class="w">
+                </span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">1434</span>
+<span class="p">,</span>
+<span class="w">
+                </span>
+<span class="s2">"name"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Rubeus Hagrid"</span>
+<span class="w">
+            </span>
+<span class="p">},</span>
+<span class="w">
+            </span>
+<span class="s2">"content"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">" restored this ticket from trash"</span>
+<span class="p">,</span>
+<span class="w">
+            </span>
+<span class="s2">"sub_contents"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[],</span>
+<span class="w">
+            </span>
+<span class="s2">"created_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2021-06-15T05:28:10Z"</span>
+<span class="w">
+        </span>
+<span class="p">},</span>
+<span class="w">
+        </span>
+<span class="p">{</span>
+<span class="w">
+            </span>
+<span class="s2">"actor"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{</span>
+<span class="w">
+                </span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">123456</span>
+<span class="p">,</span>
+<span class="w">
+                </span>
+<span class="s2">"name"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Rubeus Hagrid"</span>
+<span class="w">
+            </span>
+<span class="p">},</span>
+<span class="w">
+            </span>
+<span class="s2">"content"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">" deleted this ticket"</span>
+<span class="p">,</span>
+<span class="w">
+            </span>
+<span class="s2">"sub_contents"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[],</span>
+<span class="w">
+            </span>
+<span class="s2">"created_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2021-06-09T18:10:05Z"</span>
+<span class="w">
+        </span>
+<span class="p">},</span>
+<span class="w">
+        </span>
+<span class="p">{</span>
+<span class="w">
+            </span>
+<span class="s2">"actor"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{</span>
+<span class="w">
+                </span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">0</span>
+<span class="p">,</span>
+<span class="w">
+                </span>
+<span class="s2">"name"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Ticket Workflow"</span>
+<span class="w">
+            </span>
+<span class="p">},</span>
+<span class="w">
+            </span>
+<span class="s2">"content"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">" executed sla test 1 workflow from Ticket is raised  event"</span>
+<span class="p">,</span>
+<span class="w">
+            </span>
+<span class="s2">"sub_contents"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[</span>
+<span class="w">
+                </span>
+<span class="s2">"set Department as Development and set Group as Capacity Management Team"</span>
+<span class="p">,</span>
+<span class="w">
+                </span>
+<span class="s2">"Workflow Ends"</span>
+<span class="w">
+            </span>
+<span class="p">],</span>
+<span class="w">
+            </span>
+<span class="s2">"created_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2021-06-09T18:03:01Z"</span>
+<span class="w">
+        </span>
+<span class="p">},</span>
+<span class="w">
+        </span>
+<span class="p">{</span>
+<span class="w">
+            </span>
+<span class="s2">"actor"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{</span>
+<span class="w">
+                </span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">0</span>
+<span class="p">,</span>
+<span class="w">
+                </span>
+<span class="s2">"name"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Ticket Workflow"</span>
+<span class="w">
+            </span>
+<span class="p">},</span>
+<span class="w">
+            </span>
+<span class="s2">"content"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">" executed Copy of sla test 1 workflow from Ticket is raised  event"</span>
+<span class="p">,</span>
+<span class="w">
+            </span>
+<span class="s2">"sub_contents"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[</span>
+<span class="w">
+                </span>
+<span class="s2">"set Source as Portal"</span>
+<span class="p">,</span>
+<span class="w">
+                </span>
+<span class="s2">"Workflow Ends"</span>
+<span class="w">
+            </span>
+<span class="p">],</span>
+<span class="w">
+            </span>
+<span class="s2">"created_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2021-06-09T18:03:01Z"</span>
+<span class="w">
+        </span>
+<span class="p">},</span>
+<span class="w">
+        </span>
+<span class="p">{</span>
+<span class="w">
+            </span>
+<span class="s2">"actor"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">{</span>
+<span class="w">
+                </span>
+<span class="s2">"id"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="mi">4223</span>
+<span class="p">,</span>
+<span class="w">
+                </span>
+<span class="s2">"name"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"Filius Flitwick"</span>
+<span class="w">
+            </span>
+<span class="p">},</span>
+<span class="w">
+            </span>
+<span class="s2">"content"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"created ticket for Email210609233300,  set Status as Open, set Urgency as Low, set Priority as Medium, set Source as Portal, set Type as Incident and set Impact as Low"</span>
+<span class="p">,</span>
+<span class="w">
+            </span>
+<span class="s2">"sub_contents"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="p">[</span>
+<span class="w">
+                </span>
+<span class="s2">"System executed Default SLA Policy (SLA)"</span>
+<span class="w">
+            </span>
+<span class="p">],</span>
+<span class="w">
+            </span>
+<span class="s2">"created_at"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"2021-06-09T18:03:01Z"</span>
+<span class="w">
+        </span>
+<span class="p">}</span>
+<span class="w">
+    </span>
+<span class="p">],</span>
+<span class="w">
+    </span>
+<span class="s2">"next_page_url"</span>
+<span class="p">:</span>
+<span class="w"> </span>
+<span class="s2">"https://domain.freshservice.com/api/v2/tickets/152/activities?start_token=1809702706264195955"</span>
+<span class="w">
+</span>
+<span class="p">}</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="api-code-container"> <div class="api-code-title">Additional examples</div> <p>1. Get the 60 most recent activities performed on the ticket. Freshservice provides the 20 most recent activities and a start token for the specific set of ticket activities when running a query for the first time. To retrieve older activities, use the start token to access the next 20 sets of activities and more. For 60 recent activities, run the API request thrice and use the start token generated from the earlier request each time to access the next set of activities</p> <div class="api-code-container api-sample api-code-curl"> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code"> curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/[id]/activities?start_token=token_id'</span> </td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div> </div>
+<div class="api-code-title">Additional examples</div>
+<p>1. Get the 60 most recent activities performed on the ticket. Freshservice provides the 20 most recent activities and a start token for the specific set of ticket activities when running a query for the first time. To retrieve older activities, use the start token to access the next 20 sets of activities and more. For 60 recent activities, run the API request thrice and use the start token generated from the earlier request each time to access the next set of activities</p>
+<div class="api-code-container api-sample api-code-curl"> <div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code"> curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/[id]/activities?start_token=token_id'</span> </td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div> </div>
+<div class="api-code-content"> <div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code"> curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/[id]/activities?start_token=token_id'</span> </td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div> </div>
+<div class="code-wrapper"> <pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code"> curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/[id]/activities?start_token=token_id'</span> </td></tr></tbody></table></pre> <a class="api-code-expand" href="#">EXPAND ↓</a> </div>
+<pre class="highlight shell"><table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code"> curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/[id]/activities?start_token=token_id'</span> </td></tr></tbody></table></pre>
+<table><tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code"> curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/[id]/activities?start_token=token_id'</span> </td></tr></tbody></table>
+<tbody><tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code"> curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/[id]/activities?start_token=token_id'</span> </td></tr></tbody>
+<tr><td class="gutter gl"><div class="lineno">1</div></td><td class="code"> curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/[id]/activities?start_token=token_id'</span> </td></tr>
+<td class="gutter gl"><div class="lineno">1</div></td>
+<div class="lineno">1</div>
+<td class="code"> curl -v -u api_key:X -X GET <span class="s1">'https://domain.freshservice.com/api/v2/tickets/[id]/activities?start_token=token_id'</span> </td>
+<span class="s1">'https://domain.freshservice.com/api/v2/tickets/[id]/activities?start_token=token_id'</span>
+<a class="api-code-expand" href="#">EXPAND ↓</a>
+<div class="scroll-spy" data-itsm="true" data-msp="true" id="ticket_time_entry_attributes"><div class="api-content-main"> <h2> Time Entries <span class="api-mode-tag">Freshservice</span> <span class="api-mode-tag">Freshservice for MSPs</span> </h2> <p class="api-info-text">These APIs help to track exactly how much time an agent has spent on each ticket, start/stop timers and perform a lot of other time tracking and monitoring tasks to ensure that the support team is always performing at its peak efficiency.</p> <table class="table table-bordered api-attributes-table"> <thead> <tr> <th>Attribute</th> <th>Type</th> <th>Description</th> </tr> </thead> <tbody> <tr> <td>id</td> <td>Number</td> <td>Id of the time entry <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>workspace_id</td> <td>Number</td> <td> ID of the workspace to which the time entry belongs(inherited from the ticket's workspace). This attribute is applicable only to accounts on the Employee Support Mode. <i class="label label-info label-small">READ-ONLY</i> </td> </tr> <tr> <td>created_at</td> <td>DateTime</td> <td>Time at which this time-entry is created <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>updated_at</td> <td>DateTime</td> <td>Time at which the time-entry is updated <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>start_time</td> <td>DateTime</td> <td>The time at which the time-entry is added. If a timer, which is in stopped state, is started again, this holds date_time at which the timer is started again <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>timer_running</td> <td>Boolean</td> <td>Set to true if timer is currently running. Default value is false. At a time, only one timer can be running for an agent across the account</td> </tr> <tr> <td>billable</td> <td>Boolean</td> <td>Set as true if the time-entry is billable. Default value is true</td> </tr> <tr> <td>time_spent</td> <td>String</td> <td>The total amount of time spent by the timer in hh::mm format. This field cannot be set if timer_running is true. Mandatory if timer_running is false</td> </tr> <tr> <td>executed_at</td> <td>DateTime</td> <td>Time at which the timer is executed. Default value (unless given in request) is the time at which timer is added. Should be less than or equal to current date_time</td> </tr> <tr> <td>task_id</td> <td>Number</td> <td>Id of the task assigned to the time-entry. Task should be valid on the given ticket and assigned to agent_id</td> </tr> <tr> <td>note</td> <td>String</td> <td>Description of the time-entry</td> </tr> <tr> <td>agent_id</td> <td>Number</td> <td>The user/agent to whom this time-entry is assigned <i class="label label-info label-small">MANDATORY</i></td> </tr> <tr> <td>end_time</td> <td>string</td> <td>Time when the time entry ends. Supported for Freshservice MSPs only.</td> </tr> <tr> <td>work_type</td> <td>string</td> <td>Category of work for the time entry. Supported for Freshservice MSPs only.</td> </tr> </tbody> </table> <div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div> </div> </div>
+<div class="api-content-main"> <h2> Time Entries <span class="api-mode-tag">Freshservice</span> <span class="api-mode-tag">Freshservice for MSPs</span> </h2> <p class="api-info-text">These APIs help to track exactly how much time an agent has spent on each ticket, start/stop timers and perform a lot of other time tracking and monitoring tasks to ensure that the support team is always performing at its peak efficiency.</p> <table class="table table-bordered api-attributes-table"> <thead> <tr> <th>Attribute</th> <th>Type</th> <th>Description</th> </tr> </thead> <tbody> <tr> <td>id</td> <td>Number</td> <td>Id of the time entry <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>workspace_id</td> <td>Number</td> <td> ID of the workspace to which the time entry belongs(inherited from the ticket's workspace). This attribute is applicable only to accounts on the Employee Support Mode. <i class="label label-info label-small">READ-ONLY</i> </td> </tr> <tr> <td>created_at</td> <td>DateTime</td> <td>Time at which this time-entry is created <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>updated_at</td> <td>DateTime</td> <td>Time at which the time-entry is updated <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>start_time</td> <td>DateTime</td> <td>The time at which the time-entry is added. If a timer, which is in stopped state, is started again, this holds date_time at which the timer is started again <i class="label label-info label-small">READ-ONLY</i></td> </tr> <tr> <td>timer_running</td> <td>Boolean</td> <td>Set to true if timer is currently running. Default value is false. At a time, only one timer can be running for an agent across the account</td> </tr> <tr> <td>billable</td> <td>Boolean</td> <td>Set as true if the time-entry is billable. Default value is true</td> </tr> <tr> <td>time_spent</td> <td>String</td> <td>The total amount of time spent by the timer in hh::mm format. This field cannot be set if timer_running is true. Mandatory if timer_running is false</td> </tr> <tr> <td>executed_at</td> <td>DateTime</td> <td>Time at which the timer is executed. Default value (unless given in request) is the time at which timer is added. Should be less than or equal to current date_time</td> </tr> <tr> <td>task_id</td> <td>Number</td> <td>Id of the task assigned to the time-entry. Task should be valid on the given ticket and assigned to agent_id</td> </tr> <tr> <td>note</td> <td>String</td> <td>Description of the time-entry</td> </tr> <tr> <td>agent_id</td> <td>Number</td> <td>The user/agent to whom this time-entry is assigned <i class="label label-info label-small">MANDATORY</i></td> </tr> <tr> <td>end_time</td> <td>string</td> <td>Time when the time entry ends. Supported for Freshservice MSPs only.</td> </tr> <tr> <td>work_type</td> <td>string</td> <td>Category of work for the time entry. Supported for Freshservice MSPs only.</td> </tr> </tbody> </table> <div class="api-sticky-content" data-sticky-for="tickets"> <p> <span style="font-size: 18px;"><strong>Tickets API behavior</strong></span> </p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice:</strong> Contacts, Locations, and Departments are maintained at the overall account level.</p> <p style="font-size: 14px; margin-bottom: 8px;"><strong>Freshservice for MSPs:</strong> Contacts, Locations, and Departments are specific to each client. The attribute used for clients is <b>workspace_id</b>. Values provided for these fields belong to the client specified in the API request.</p> <p style="font-size: 14px;"><a href="#intro">Learn more</a> about Freshservice and Freshservice for MSPs.</p> </div> </div>
